@@ -330,3 +330,4 @@ body.fd #martech{padding-top:128px}@media (max-width:900px){body.fd #martech{pad
 /* v12: smaller hero headline */
 body.fd .hero h1{font-size:clamp(38px,4.3vw,66px);max-width:960px!important}
 body.fd .hero .lead{font-size:clamp(16px,1.2vw,18px)}
+body.fd.l-center .tool-cloud{margin-bottom:56px}
