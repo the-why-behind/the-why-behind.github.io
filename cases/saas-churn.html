@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who leaves a SaaS company, and why? · Anastasiia Nevalahti</title>
+<meta name="description" content="An interactive 4-page Tableau dashboard that tracks recurring revenue, finds the customer segments that churn the most, and tests whether product usage or customer support explain it.">
+<meta property="og:title" content="Who leaves a SaaS company, and why? · Anastasiia Nevalahti">
+<meta property="og:description" content="An interactive 4-page Tableau dashboard that tracks recurring revenue, finds the customer segments that churn the most, and tests whether product usage or customer support explain it.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<script src="../lightbox.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html">Anastasiia Nevalahti</a>
+<nav class="nav" aria-label="Main">
+<a href="../index.html#martech">Martech &amp; CRM</a>
+<a href="../index.html#analytics">Analytics</a>
+<a href="../index.html#marketing">Marketing</a>
+<a href="../index.html#about">About</a>
+<a href="../index.html#contact">Contact</a>
+</nav>
+</div></header>
+<main>
+<section class="case-hero"><div class="wrap narrow stack">
+<a class="back" href="../index.html">← All projects</a>
+<p class="eyebrow">Data &amp; Analytics</p>
+<h1 style="font-size:clamp(32px,5vw,52px)">Who leaves a SaaS company, and why?</h1>
+<p class="lead">An interactive 4-page Tableau dashboard that tracks recurring revenue, finds the customer segments that churn the most, and tests whether product usage or customer support explain it.</p>
+<div class="facts"><div><span>Type</span><p>Analytics case study</p></div><div><span>Year</span><p>2026</p></div><div><span>Data</span><p>RavenStack SaaS dataset, Kaggle (synthetic, MIT)</p></div><div><span>Tools</span><p>Tableau, Google Sheets, LOD expressions</p></div></div>
+</div></section>
+<div class="wrap narrow"><img class="cover" src="../images/saas-churn-drivers.jpg" alt="Who leaves a SaaS company, and why?"></div>
+<section class="case-body"><div class="wrap narrow">
+<h2>Key results</h2><div class="results"><div class="card"><span class="metric">43.5%</span><p>churn for DevTools customers from events, twice the average</p></div><div class="card"><span class="metric">74%</span><p>of active MRR comes from Enterprise</p></div><div class="card"><span class="metric">22%</span><p>churn on every price plan: pricing is not the driver</p></div></div><h2>The business question</h2><p>The company grew monthly recurring revenue from almost zero to $10.7M in two years, but 22% of its 500 customers have churned. Before spending money on retention, leadership needs to know where to focus. The dashboard, built for Customer Success, RevOps and Product teams, answers three questions:</p><ol><li><strong>Revenue:</strong> how is recurring revenue developing, and how much are we losing each month?</li><li><strong>Churn drivers:</strong> which customers leave, and which factors do and do not drive churn?</li><li><strong>Product and support:</strong> do product usage, product errors or support quality explain churn?</li></ol><h2>Data and model</h2><p>Five tables: accounts (500), subscriptions (5,000), feature usage (25,000), support tickets (2,000) and churn events (600). They are stored in Google Sheets and connected to Tableau as a live source, so the dashboard refreshes without manual preparation.</p><p>The tables describe different things, so joining them into one flat table would duplicate rows and inflate totals. Instead I connected them with <strong>Tableau relationships</strong>, with accounts at the centre, and checked that row counts matched the source exactly.</p><p>A subscription has only a start and end date, so to chart MRR month by month I built a 24-month calendar and joined it to a copy of the subscriptions table:</p><pre><code>Start Date                      &lt;= Month End
+IFNULL(End Date, #2099-12-31#)  &gt;= Month Start</code></pre><h2>Data quality checks</h2><div class="table-wrap"><table><tr><th>What I found</th><th>How I handled it</th></tr><tr><td>Three different definitions of churn (110, 352 and 312 accounts)</td><td>Account flag for the churn rate, churn events for reasons; definitions explained in the dashboard</td></tr><tr><td>Each customer has 2–19 subscriptions</td><td>Revenue per subscription, churn per account (distinct count)</td></tr><tr><td>Very fast customer growth</td><td>Compared rates, never absolute counts</td></tr><tr><td>193 of 486 ended subscriptions end in the last month of data</td><td>Marked on the chart as a likely cut-off effect</td></tr><tr><td>41% of tickets have no satisfaction score</td><td>Averages use only answered tickets</td></tr><tr><td>Some segments have fewer than 20 customers</td><td>Group size shown in every tooltip</td></tr></table></div><h2>How it was built</h2><p><strong>Churn at the right level.</strong> A customer appears in many rows, so churn uses distinct account IDs:</p><pre><code>COUNTD(IF [Churn Flag] THEN [Account Id] END) / COUNTD([Account Id])</code></pre><p><strong>A company average that never changes</strong> with how a chart is split, using a LOD expression:</p><pre><code>{ FIXED : COUNTD(IF [Churn Flag] THEN [Account Id] END) } / { FIXED : COUNTD([Account Id]) }</code></pre><p><strong>Colour only meaningful differences:</strong> a segment turns orange or blue only if it differs from the average by more than 2 percentage points.</p><ul><li>Navigation buttons between the four pages and one Industry filter across all of them.</li><li>A parameter that switches a chart between industry, country, acquisition channel and plan tier.</li><li>Filter actions: clicking a heatmap cell shows the churn reasons, signup cohorts and KPIs of that segment.</li><li>Chart titles state the finding, for example “DevTools customers from events churn the most”.</li></ul><h2>Key findings</h2><ol><li><strong>Churn depends on the segment.</strong> DevTools customers churn at 31.0%, Cybersecurity at 16.0%. Customers from events churn at 30.2%, from partners at 14.6%.</li><li><strong>The combination matters most.</strong> DevTools from events: 43.5%; Cybersecurity from partners: only 5.0%. For HealthTech, partners are the worst channel (35.7%).</li><li><strong>The price plan does not drive churn.</strong> Basic, Pro and Enterprise all churn at about 22%.</li><li><strong>Revenue is concentrated.</strong> Enterprise brings 74% of active MRR ($7.5M of $10.2M).</li><li><strong>Product usage does not explain churn.</strong> Churned and retained customers used the product equally (522 vs 495 uses per account).</li><li><strong>Support priorities do not work.</strong> Urgent tickets take 34.6 hours, low-priority ones 36.3 hours.</li><li><strong>Escalations are a warning sign.</strong> Customers with an escalated ticket churn at 25.3%, others at 21.2%. Customers who never contacted support churn at 25.0%.</li></ol><h2>Recommendations</h2><ol><li><strong>Review event marketing for DevTools:</strong> qualify these leads more strictly or move budget to partners.</li><li><strong>Treat escalations as a churn alert</strong> that automatically notifies the Customer Success manager.</li><li><strong>Contact silent customers</strong> with regular check-ins.</li><li><strong>Fix the support priority process.</strong></li><li><strong>Focus retention on Enterprise</strong>, which is 74% of revenue.</li></ol><h2>Limitations</h2><p>The data is synthetic, so the results demonstrate the method rather than facts about a real company. The dashboard shows which segments churn more, not why; a churn model and survival analysis would be the next steps, and confidence intervals would show the uncertainty in small segments.</p><div class="gallery" style="margin-top:40px"><img src="../images/saas-overview.jpg" alt="Who leaves a SaaS company, and why?, project image" loading="lazy"><img src="../images/saas-product-support.jpg" alt="Who leaves a SaaS company, and why?, project image" loading="lazy"><img src="../images/saas-about.jpg" alt="Who leaves a SaaS company, and why?, project image" loading="lazy"></div><div class="row" style="margin-top:24px"><a class="btn primary" href="https://public.tableau.com/app/profile/anastasiia.nevalahti/viz/RavenStackSaaSdata/About" target="_blank" rel="noopener">Open the live dashboard →</a></div><div class="next"><span></span><a href="public-expenditure-finland.html">Where does Finnish public money go? →</a></div>
+</div></section>
+</main>
+<footer class="footer" id="contact"><div class="wrap">
+<div class="stack"><h2>Let's talk</h2><p>Open to Martech, CRM and marketing analytics roles in Finland.</p></div>
+<div class="row">
+<a class="btn light" href="mailto:anastasiia.nevalahti@gmail.com">Email me</a>
+<a class="btn outline-light" href="https://www.linkedin.com/in/anastasiia-nevalahti/" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn outline-light" href="../cv/Anastasiia_Nevalahti_CV.pdf" target="_blank" rel="noopener">Download CV</a>
+</div>
+</div>
+<div class="wrap"><p class="copyright">© 2026 Anastasiia Nevalahti · Helsinki, Finland</p></div>
+</footer>
+</body>
+</html>
