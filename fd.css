@@ -336,3 +336,4 @@ body.fd main>section.section:not(.dark){padding-top:0!important;padding-bottom:0
 body.fd main>section.section+section.section,body.fd main>section.hero+section{margin-top:104px!important}
 body.fd .footer{margin-top:104px}
 @media (max-width:900px){body.fd main>section.section+section.section,body.fd main>section.hero+section{margin-top:72px!important}body.fd .footer{margin-top:72px}}
+body.fd #martech .section-head,body.fd #analytics .section-head{margin-bottom:56px}@media (max-width:900px){body.fd #martech .section-head,body.fd #analytics .section-head{margin-bottom:36px}}
