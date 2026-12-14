@@ -13,11 +13,13 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="fd.css">
 <script src="lightbox.js" defer></script>
+<script src="fd.js" defer></script>
 </head>
-<body>
+<body class="fd p-cherry l-center">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="wrap">
 <a class="logo" href="index.html">Anastasiia Nevalahti</a>
@@ -30,9 +32,18 @@
 </nav>
 </div></header>
 <main id="main">
-<section class="wrap stack" style="gap:28px;padding-top:72px;padding-bottom:80px">
+<section class="wrap stack hero" style="gap:28px;padding-top:72px;padding-bottom:80px">
+<div class="fd-only tool-cloud" aria-hidden="true"><div class="tc-in">
+<div class="tc c-ads glass-d"><span class="vt">Google Ads · Meta Ads</span><b class="lg">Ads &amp; web</b><small>WordPress · Wix</small></div>
+<div class="tc c-bi glass-l"><span class="pill">Looker Studio</span><span class="pill solid">Tableau</span><span class="pill">Power BI</span><b class="lg2">BI &amp; reporting</b></div>
+<div class="tc c-data solid-coral"><span class="dot">SQL</span><span class="dot">Python</span><span class="dot">pandas</span><span class="dot plus">+</span></div>
+<div class="tc c-track solid-cherry"><i class="dots3"></i><b class="xl">GA4</b><small class="r">+ Google Tag Manager</small><small>Tracking</small></div>
+<div class="tc c-crm glass-d front"><span class="badge">+</span><small class="o">CRM &amp; email</small><b class="xl">Klaviyo</b><small class="o2">newsletters · GDPR basics</small></div>
+<div class="tc c-st solid-cream"><small>Data</small><b class="lg">Streamlit</b><small class="r">Excel</small></div>
+<div class="tc c-sc glass-l"><b class="md">Search Console</b></div>
+</div></div>
 <p class="eyebrow">Martech &amp; CRM Specialist · Helsinki</p>
-<h1 style="max-width:900px">I connect customer data, tracking and automation so marketing becomes measurable.</h1>
+<h1 style="max-width:900px">I connect customer data, tracking and automation <span class="soft-words">so marketing becomes</span> <em>measurable.</em></h1>
 <p class="lead">4 years in hands-on marketing, plus data analytics (SQL, Python, Tableau, Power BI). I set up tracking, segment customers and turn the data into automated CRM flows.</p>
 <div class="row">
 <a class="btn primary" href="#martech">See projects</a>
@@ -46,6 +57,18 @@
 </div>
 </section>
 
+<section class="fd-only story" aria-hidden="true"><div class="story-pin">
+<div class="st-cap"><span class="c c1">customer data,</span><span class="c c2">tracking and automation</span><span class="c c3">measurable.</span></div>
+<div class="st-stage">
+<div class="fold sf sf3"><img src="images/public-expenditure-3.png" alt=""><span class="lab">Analytics</span></div>
+<div class="fold sf sf2"><img src="images/saas-churn-drivers.jpg" alt=""><span class="lab">Data</span></div>
+<div class="fold sf sf1"><img src="images/customer-data-audit.png" alt=""><span class="lab">Martech &amp; CRM</span><span class="mono-n">AN</span></div>
+<span class="chip" data-g="1" data-x="-540" data-y="-230">Python</span><span class="chip" data-g="1" data-x="520" data-y="-240">pandas</span><span class="chip" data-g="1" data-x="-260" data-y="250">RFM</span>
+<span class="chip" data-g="2" data-x="560" data-y="210">GA4</span><span class="chip" data-g="2" data-x="-560" data-y="-220">GTM</span><span class="chip" data-g="2" data-x="200" data-y="260">Klaviyo</span>
+<span class="chip" data-g="3" data-x="-520" data-y="240">Tableau</span><span class="chip" data-g="3" data-x="560" data-y="-230">SQL</span><span class="chip" data-g="3" data-x="-140" data-y="270">Looker Studio</span>
+</div>
+<div class="st-bar"><i></i></div>
+</div></section>
 <section class="section white" id="martech"><div class="wrap">
 <div class="section-head"><p class="eyebrow">01 · Main focus</p><h2>Martech &amp; CRM</h2><p style="max-width:640px">Customer data, segmentation, tracking and automation: the technical side of marketing.</p></div>
 <div class="grid">
@@ -57,11 +80,13 @@
 <div class="links"><a href="cases/customer-data-audit.html">Case study →</a><a href="https://asiakasdata-pikatarkastus.streamlit.app/" target="_blank" rel="noopener">Live app →</a><a href="https://github.com/the-why-behind/asiakasdata-pikatarkastus" target="_blank" rel="noopener">Code →</a></div>
 </article>
 <article class="card">
+<div class="fd-only thumb sheet" aria-hidden="true"></div>
 <div class="row" style="gap:10px"><h3>CRM automation demo</h3><span class="tag soon">Coming January 2027</span></div>
 <p>A test shop connected to a CRM platform: welcome, abandoned cart and win-back flows built on the RFM segments from my audit app.</p>
 <div class="tags"><span class="tag">Email automation</span><span class="tag">Segmentation</span><span class="tag">Klaviyo</span></div>
 </article>
 <article class="card">
+<div class="fd-only thumb sheet" aria-hidden="true"></div>
 <h3>Tracking &amp; reporting setup</h3>
 <p>Event tracking and conversion measurement in GA4 and Google Tag Manager, with automated client reporting in Looker Studio.</p>
 <div class="tags"><span class="tag">GA4</span><span class="tag">GTM</span><span class="tag">Looker Studio</span></div>
@@ -88,6 +113,7 @@
 <div class="links"><a href="cases/public-expenditure-finland.html">Case study →</a><a href="https://github.com/the-why-behind/public-expenditure-finland/blob/main/Public_expenditure.ipynb" target="_blank" rel="noopener">Notebook →</a></div>
 </article>
 <article class="card">
+<div class="fd-only thumb sheet" aria-hidden="true"></div>
 <h3>How did IPL teams spend their player budget?</h3>
 <p>Ten business questions answered in SQL on 228 players across 10 teams. Finding: 9% of players take 34% of all spending.</p>
 <div class="tags"><span class="tag">SQL</span><span class="tag">CTEs</span><span class="tag">Window functions</span></div>
