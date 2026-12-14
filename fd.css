@@ -338,3 +338,7 @@ body.fd .footer{margin-top:104px}
 @media (max-width:900px){body.fd main>section.section+section.section,body.fd main>section.hero+section{margin-top:72px!important}body.fd .footer{margin-top:72px}}
 body.fd #martech .section-head,body.fd #analytics .section-head{margin-bottom:56px}@media (max-width:900px){body.fd #martech .section-head,body.fd #analytics .section-head{margin-bottom:36px}}
 body.fd .hero::after{display:none!important}
+/* v14: case pages - tighter gap above Key results, more room before cards */
+body.fd .case-hero{padding-bottom:16px}
+body.fd .case-body{padding-top:40px}
+body.fd .case-body .results{margin-top:28px;margin-bottom:24px}
