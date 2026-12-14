@@ -326,3 +326,4 @@ body.fd .nav a:hover{color:#FFD6C4}
 body.fd .case-body .card,body.fd .case-body .results .card{background:linear-gradient(140deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.28) 55%,rgba(255,228,222,.38) 100%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 40px -26px rgba(90,20,30,.35);border-radius:22px}
 body.fd .case-body .results .metric{background:linear-gradient(90deg,var(--d2,#7A2230),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
 body.fd .site-header .wrap{background:rgba(42,20,24,.78)}
+body.fd #martech{padding-top:128px}@media (max-width:900px){body.fd #martech{padding-top:96px}}
