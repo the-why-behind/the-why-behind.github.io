@@ -327,3 +327,6 @@ body.fd .case-body .card,body.fd .case-body .results .card{background:linear-gra
 body.fd .case-body .results .metric{background:linear-gradient(90deg,var(--d2,#7A2230),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
 body.fd .site-header .wrap{background:rgba(42,20,24,.78)}
 body.fd #martech{padding-top:128px}@media (max-width:900px){body.fd #martech{padding-top:96px}}
+/* v12: smaller hero headline */
+body.fd .hero h1{font-size:clamp(38px,4.3vw,66px);max-width:960px!important}
+body.fd .hero .lead{font-size:clamp(16px,1.2vw,18px)}
