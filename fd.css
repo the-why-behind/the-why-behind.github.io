@@ -219,3 +219,32 @@ body.fd.l-center .tc-in{transform:scale(var(--cs,.78));transform-origin:50% 0}
 .hero-stats .card{background:rgba(255,255,255,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:22px}
 .hero-stats .metric{background:linear-gradient(90deg,var(--coral),var(--coral2));-webkit-background-clip:text;background-clip:text;color:transparent}
 @media (max-width:900px){body.fd .hero{height:auto;min-height:0;padding:48px 22px 40px!important}body.fd .hero::after{opacity:.3}body.fd:has(.hero) .site-header{position:relative;top:0;margin:10px 0}body.fd .hero h1{font-size:clamp(38px,10vw,56px)}}
+/* compact sizing + folders three in a row */
+body.fd{font-size:16px}
+body.fd p{font-size:15px;line-height:1.6}
+body.fd .lead{font-size:17px}
+body.fd h2{font-size:clamp(30px,3.4vw,44px)}
+body.fd h3{font-size:19px}
+body.fd .section{padding:64px 0}
+body.fd .section-head{margin-bottom:28px;gap:10px}
+body.fd .tag{font-size:12.5px;padding:4px 11px}
+body.fd .card .links{font-size:14px;gap:16px}
+body.fd .metric{font-size:34px}
+body.fd .result-card h3{font-size:17px}
+body.fd .site-header .wrap{padding:9px 12px 9px 22px}
+body.fd .nav a{font-size:13.5px}
+body.fd .logo{font-size:16px}
+body.fd .grid:not(.small){gap:22px}
+body.fd .section .grid:not(.small),body.fd.l-center .section .grid:not(.small){grid-template-columns:repeat(3,minmax(0,1fr))}
+body.fd.l-center .section .grid:not(.small)>.card:first-child{grid-column:auto;padding-right:24px}
+body.fd .grid:not(.small)>.card{padding:150px 22px 22px;gap:10px}
+body.fd .grid:not(.small)>.card .thumb,body.fd.l-center .section .grid:not(.small)>.card:first-child .thumb{left:9%;right:auto;width:82%;height:170px;top:0;z-index:0}
+body.fd .grid:not(.small)>.card::before{inset:112px 0 0 0;border-radius:0 18px 18px 18px}
+body.fd .grid:not(.small)>.card::after,body.fd.l-center .section .grid:not(.small)>.card:first-child::after{top:86px;height:28px;width:46%}
+body.fd .grid:not(.small)>.card h3::after{font-size:22px;top:-4px}
+body.fd .hero-stats .card{padding:20px 22px}
+body.fd .footer{padding:56px 0}
+body.fd .footer h2{font-size:clamp(30px,3.4vw,44px)}
+.case-body h2{font-size:26px!important}
+body.fd .case-hero h1{font-size:clamp(34px,4.2vw,54px)}
+@media (max-width:900px){body.fd .section .grid:not(.small),body.fd.l-center .section .grid:not(.small){grid-template-columns:1fr}}
