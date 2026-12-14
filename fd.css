@@ -298,3 +298,9 @@ body.fd .hero .hero-stats .metric{background:none;-webkit-text-fill-color:#2A0E1
 @media (max-width:900px){body.fd .hero{min-height:0;padding:40px 22px 28px!important}body.fd .hero .hero-stats{margin-top:12px}}
 @media (min-width:1100px){body.fd .tools{grid-template-columns:repeat(5,1fr)}}
 @media (max-width:640px){body.fd .nav{padding-right:12px}}
+/* v7: numbers first, then tool cards */
+body.fd .hero .hero-stats{order:9;margin-top:28px}
+body.fd.l-center .tool-cloud{order:10;margin-top:56px;margin-bottom:8px}
+body.fd .hero .hero-stats .card{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35)}
+body.fd .hero .hero-stats .card p{color:rgba(255,255,255,.86)}
+body.fd .hero .hero-stats .metric{-webkit-text-fill-color:#fff;color:#fff}
