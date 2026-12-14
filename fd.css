@@ -248,3 +248,15 @@ body.fd .footer h2{font-size:clamp(30px,3.4vw,44px)}
 .case-body h2{font-size:26px!important}
 body.fd .case-hero h1{font-size:clamp(34px,4.2vw,54px)}
 @media (max-width:900px){body.fd .section .grid:not(.small),body.fd.l-center .section .grid:not(.small){grid-template-columns:1fr}}
+/* v3: lower header, framed hero, tools spread edge to edge */
+body.fd:has(.hero) .site-header{top:24px}
+body.fd .hero{margin:12px;width:auto;border-radius:32px;height:calc(100vh - 24px);min-height:620px;padding-top:calc(96px + 2vh)!important}
+body.fd.l-center .tc-in{inset:0 auto auto 0;width:calc(100% / var(--cs,.78));height:calc(100% / var(--cs,.78));transform:scale(var(--cs,.78));transform-origin:0 0}
+body.fd.l-center .c-st{left:1%;top:10px}
+body.fd.l-center .c-crm{left:9%;top:200px}
+body.fd.l-center .c-track{left:27%;top:80px}
+body.fd.l-center .c-sc{left:41%;top:340px}
+body.fd.l-center .c-data{left:calc(50% - 40px);top:0}
+body.fd.l-center .c-bi{left:calc(72% - 200px);top:120px}
+body.fd.l-center .c-ads{left:calc(99% - 300px);top:-20px}
+@media (max-width:900px){body.fd .hero{margin:8px;height:auto;min-height:0;border-radius:24px;padding:48px 22px 40px!important}body.fd:has(.hero) .site-header{top:0}}
