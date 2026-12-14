@@ -29,7 +29,5 @@ function draw(){
 }
 addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});addEventListener('resize',draw);draw();
 // reveal on scroll
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
-document.querySelectorAll('.section .card,.result-card,.section-head').forEach(el=>{el.classList.add('rv');io.observe(el)});
 })();
 (function(){function cs(){var s=Math.min(.8,Math.max(.5,innerWidth/1900));document.documentElement.style.setProperty('--cs',s.toFixed(3));}cs();addEventListener('resize',cs);})();

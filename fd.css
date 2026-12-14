@@ -304,3 +304,5 @@ body.fd.l-center .tool-cloud{order:10;margin-top:56px;margin-bottom:8px}
 body.fd .hero .hero-stats .card{background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.35)}
 body.fd .hero .hero-stats .card p{color:rgba(255,255,255,.86)}
 body.fd .hero .hero-stats .metric{-webkit-text-fill-color:#fff;color:#fff}
+/* v8: content always visible, no fade-in on scroll */
+body.fd .rv{opacity:1!important;transform:none!important;transition:none!important}
