@@ -32,3 +32,4 @@ addEventListener('scroll',()=>requestAnimationFrame(draw),{passive:true});addEve
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15});
 document.querySelectorAll('.section .card,.result-card,.section-head').forEach(el=>{el.classList.add('rv');io.observe(el)});
 })();
+(function(){function cs(){var s=Math.min(.82,Math.max(.45,(innerHeight-560)/540));document.documentElement.style.setProperty('--cs',s.toFixed(3));}cs();addEventListener('resize',cs);})();

@@ -207,3 +207,15 @@ body.fd .nav{gap:0 14px}body.fd .nav a{font-size:14px;padding:6px 0}
 body.fd .hero{border-radius:24px;padding:48px 22px 32px!important;margin:0 10px}
 body.fd .section.dark,body.fd .footer{border-radius:24px;margin-left:10px;margin-right:10px}
 }
+/* full-bleed first screen */
+body.fd:has(.hero) .site-header{position:fixed;left:0;right:0;top:12px;margin:0}
+body.fd .hero{max-width:none;width:100%;margin:0;border-radius:0 0 36px 36px;height:100vh;min-height:640px;box-sizing:border-box;padding:calc(84px + 2vh) 32px 0!important;justify-content:flex-start;gap:min(26px,2.4vh)!important;overflow:hidden}
+body.fd .hero h1{font-size:min(6vw,7.4vh)}
+body.fd .hero .lead{font-size:min(19px,2.2vh)}
+body.fd .hero .btn{padding:min(12px,1.3vh) 22px}
+body.fd.l-center .tool-cloud{flex:1 1 auto;height:auto;min-height:0;margin-top:1vh;width:100%}
+body.fd.l-center .tc-in{transform:scale(var(--cs,.78));transform-origin:50% 0}
+.hero-stats{padding:48px 32px 8px}
+.hero-stats .card{background:rgba(255,255,255,.55);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.8);border-radius:22px}
+.hero-stats .metric{background:linear-gradient(90deg,var(--coral),var(--coral2));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (max-width:900px){body.fd .hero{height:auto;min-height:0;padding:48px 22px 40px!important}body.fd .hero::after{opacity:.3}body.fd:has(.hero) .site-header{position:relative;top:0;margin:10px 0}body.fd .hero h1{font-size:clamp(38px,10vw,56px)}}
