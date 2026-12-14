@@ -315,3 +315,14 @@ body.fd .hero .hero-stats .card{background:rgba(255,255,255,.14)}
 .tc-in{perspective:none}
 /* keep 2D scale */
 .sf,.sf img{will-change:auto!important}
+/* v10: dark glass menu with white text, more side padding */
+body.fd .site-header .wrap{background:rgba(36,18,22,.55);border-color:rgba(255,255,255,.22);padding:10px 36px!important}
+body.fd .site-header a,body.fd .nav a{color:#fff}
+body.fd .nav a:hover{color:#FFD6C4}
+@media (max-width:640px){body.fd .site-header .wrap{padding:12px 22px!important}}
+@media (max-width:640px){body.fd .site-header .wrap{box-sizing:border-box;width:auto;max-width:none}}
+@media (max-width:640px){body.fd .nav{min-width:0;max-width:100%}}
+/* v11: glass cards on case pages */
+body.fd .case-body .card,body.fd .case-body .results .card{background:linear-gradient(140deg,rgba(255,255,255,.62) 0%,rgba(255,255,255,.28) 55%,rgba(255,228,222,.38) 100%);border:1px solid rgba(255,255,255,.85);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 18px 40px -26px rgba(90,20,30,.35);border-radius:22px}
+body.fd .case-body .results .metric{background:linear-gradient(90deg,var(--d2,#7A2230),var(--coral));-webkit-background-clip:text;background-clip:text;color:transparent}
+body.fd .site-header .wrap{background:rgba(42,20,24,.78)}
