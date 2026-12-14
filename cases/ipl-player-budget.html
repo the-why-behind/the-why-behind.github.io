@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How did IPL teams spend their player budget? · Anastasiia Nevalahti</title>
+<meta name="description" content="Ten business questions answered with SQL on squad data from the Indian Premier League: 228 players, 10 teams and their player prices.">
+<meta property="og:title" content="How did IPL teams spend their player budget? · Anastasiia Nevalahti">
+<meta property="og:description" content="Ten business questions answered with SQL on squad data from the Indian Premier League: 228 players, 10 teams and their player prices.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="site-header"><div class="wrap">
+<a class="logo" href="../index.html">Anastasiia Nevalahti</a>
+<nav class="nav" aria-label="Main">
+<a href="../index.html#martech">Martech &amp; CRM</a>
+<a href="../index.html#analytics">Analytics</a>
+<a href="../index.html#marketing">Marketing</a>
+<a href="../index.html#about">About</a>
+<a href="../index.html#contact">Contact</a>
+</nav>
+</div></header>
+<main>
+<section class="case-hero"><div class="wrap narrow stack">
+<a class="back" href="../index.html">← All projects</a>
+<p class="eyebrow">Data &amp; Analytics</p>
+<h1 style="font-size:clamp(32px,5vw,52px)">How did IPL teams spend their player budget?</h1>
+<p class="lead">Ten business questions answered with SQL on squad data from the Indian Premier League: 228 players, 10 teams and their player prices.</p>
+<div class="facts"><div><span>Type</span><p>SQL case study</p></div><div><span>Year</span><p>2026</p></div><div><span>Data</span><p>IPL squads: 228 players, 10 teams</p></div><div><span>Tools</span><p>MySQL: CTEs, window functions, subqueries, CASE</p></div></div>
+</div></section>
+<div class="wrap narrow"></div>
+<section class="case-body"><div class="wrap narrow">
+<h2>Key results</h2><div class="results"><div class="card"><span class="metric">34%</span><p>of all spending goes to 21 top-priced players (9%)</p></div><div class="card"><span class="metric">3.5×</span><p>retained players cost more than auction buys on average</p></div><div class="card"><span class="metric">40%</span><p>of one team&#x27;s budget spent on just two players</p></div></div><h2>The question</h2><p>How do teams distribute a limited player budget? Do they spread it across the squad or concentrate it on a few stars, and does a player's origin or acquisition route affect the price?</p><h2>How I did it</h2><p>I loaded the squad data into MySQL and answered ten business questions, each with the SQL technique that fits it:</p><ul><li><strong>Aggregation:</strong> total spending per team.</li><li><strong>CTEs and window functions</strong> (ROW_NUMBER, SUM OVER): the two most expensive players in each team and each player's share of the team budget.</li><li><strong>CASE:</strong> High, Medium and Low price brackets and the number of players in each.</li><li><strong>Subqueries and correlated subqueries:</strong> Indian vs overseas average price, players paid above their team average, and the most expensive player in each role.</li></ul><h2>Findings</h2><ul><li><strong>Budgets are almost identical.</strong> Nine of ten teams spent between 116.6 and 119.9 crore. Only Kolkata Knight Riders left a noticeable part unspent (108 crore).</li><li><strong>Money is concentrated in stars.</strong> 21 High-priced players (over 15 crore) take 34% of all spending, while 151 Low-priced players share 19%.</li><li><strong>Strategies differ.</strong> Lucknow Super Giants spent 40% of its budget on its top two players, while Delhi Capitals spent 26%.</li><li><strong>Retaining is expensive.</strong> Retained players cost 11.8 crore on average, auction buys 3.4 crore.</li><li><strong>Origin does not set the price.</strong> Indian and overseas players cost almost the same on average (5.2 crore).</li></ul><div class="row" style="margin-top:24px"><a class="btn primary" href="https://github.com/the-why-behind/SQLCaseStudy_IPL">View the SQL code on GitHub →</a></div><div class="next"><a href="public-expenditure-finland.html">← Where does Finnish public money go?</a><a href="../index.html">Back to all projects →</a></div>
+</div></section>
+</main>
+<footer class="footer" id="contact"><div class="wrap">
+<div class="stack"><h2>Let's talk</h2><p>Open to Martech, CRM and marketing analytics roles in Finland.</p></div>
+<div class="row">
+<a class="btn light" href="mailto:anastasiia.nevalahti@gmail.com">Email me</a>
+<a class="btn outline-light" href="https://www.linkedin.com/in/anastasiia-nevalahti/">LinkedIn</a>
+<a class="btn outline-light" href="../cv/Anastasiia_Nevalahti_CV.pdf">Download CV</a>
+</div>
+</div>
+<div class="wrap"><p class="copyright">© 2026 Anastasiia Nevalahti · Helsinki, Finland</p></div>
+</footer>
+</body>
+</html>
